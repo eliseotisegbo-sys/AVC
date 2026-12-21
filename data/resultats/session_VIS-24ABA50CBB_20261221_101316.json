@@ -1,0 +1,15 @@
+{
+  "exam_label": "Examen 002",
+  "case_id": "VIS-24ABA50CBB",
+  "timestamp": "20261221_101316",
+  "app_version": "1.0.0",
+  "is_hu_calibrated": false,
+  "num_slices": 1,
+  "summary": {
+    "suspected_type": "Anomalies mixtes suspectées",
+    "total_pixels": 4604,
+    "total_volume_ml": null,
+    "largest_zone_ml": null,
+    "affected_slices": "1"
+  }
+}
